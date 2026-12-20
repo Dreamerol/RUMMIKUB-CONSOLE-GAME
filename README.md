@@ -17,6 +17,7 @@
 <br>
 
 
+
 <a href="https://github.com/Dreamerol/AI-STUDIO" target="_blank">
   <img
     src="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/!!!_RUMMICUB.JPG"
@@ -28,29 +29,11 @@
 
 
 
-
-
-
 <br>
 
 <br>
 
 <br>
-
-<br>
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -69,32 +52,6 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 </a>
 
 </div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<br>
-
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -187,19 +144,6 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
 ---
 
 
@@ -214,12 +158,6 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 
 
 
-
-
-
-
-
-<br>
 
 <br>
 
