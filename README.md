@@ -136,14 +136,6 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 
 
 
-
-
-
-
-
-
-
-
 ---
 
 
@@ -163,21 +155,6 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 
 
 
-
-
-
-
-
-
-
-<div align="left">
-
-🖥 **Development Environment:** Visual Studio  
-💻 **Language:** C++  
-🛠 **Paradigms:** Procedural programming, modular design  
-🎯 **Target Audience:** Students, beginner to intermediate C++ developers  
-
-</div>
 
 
 ---
